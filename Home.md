@@ -1,18 +1,22 @@
-# Host System Requirements
+# Introduction
 
-Host machine running a GNU/Linux OS preferably Ubuntu 20.04
+Calixto System’s optimum SOM's are ideal “Brain” for customer’s product development. Right processor selection, availability of extensive interfaces and optimum design makes our SOM scalable and yet affordable
 
->Please ensure you have git installed in your host machine
+This Wiki Page will guide you to
 
-    $ sudo apt-get install git``
+- Create an image based on Linux Filesystem.
+- Boot the image from different interfaces NAND, SD CARD or eMMC.
+- Build applications for Calixto SOMs
 
-> Download toolchain from below link
+At present , following products are supported by Calixto on Linux Filesystem
 
-[calixto-nxp-toolchain](https://github.com/eaglelinuxplatform/calixto-nxp-toolchain)
+* [i.MAX6ULL-VERSA-SOM](https://github.com/eaglelinuxplatform)
+* [i.MAX6ULL-TINY-SOM](https://github.com/eaglelinuxplatform)
 
+Go to the website and check all of the product's features
 
-> After cloning the nxp-toolchain, source the compiler settings.  
+* [Calixto Products](https://www.calixtosystems.com/?product_cat=system-on-module-powerful-faster-to-market)
 
-    $ cd calixto-nxp-toolchain
-    $ source compiler_settings
+Go to the wiki 
 
+* [Calixto Debian Wiki](https://bitbucket.org/calixtolinuxplatform/calixto-am335x-debian/wiki/calixto-debian-wiki)
