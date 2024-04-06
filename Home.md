@@ -10,7 +10,7 @@ This Wiki Page will guide you to
 
 At present , following products are supported by Calixto on Linux Filesystem
 
-* [i.MAX6ULL-VERSA-SOM](https://github.com/eaglelinuxplatform)
+* [i.MAX6ULL-VERSA-SOM](https://github.com/eaglelinuxplatform/calixto-nxp-linux/wiki/i.MAX6ULL%E2%80%90VERSA%E2%80%90SOM)
 * [i.MAX6ULL-TINY-SOM](https://github.com/eaglelinuxplatform)
 
 Go to the website and check all of the product's features
