@@ -1,22 +1,59 @@
-# Introduction
-
-Calixto System’s optimum SOM's are ideal “Brain” for customer’s product development. Right processor selection, availability of extensive interfaces and optimum design makes our SOM scalable and yet affordable
-
-This Wiki Page will guide you to
-
-- Create an image based on Linux Filesystem.
-- Boot the image from different interfaces NAND, SD CARD or eMMC.
-- Build applications for Calixto SOMs
-
-At present , following products are supported by Calixto on Linux Filesystem
-
-* [i.MAX6ULL-VERSA-SOM](https://github.com/eaglelinuxplatform/calixto-nxp-linux/wiki/i.MAX6ULL%E2%80%90VERSA%E2%80%90SOM)
-* [i.MAX6ULL-TINY-SOM](https://github.com/eaglelinuxplatform/calixto-nxp-linux/wiki/i.MAX6ULL%E2%80%90TINY%E2%80%90SOM)
-
-Go to the website and check all of the product's features
-
-* [Calixto Products](https://www.calixtosystems.com/?product_cat=system-on-module-powerful-faster-to-market)
-
-Go to the wiki 
-
-* [Calixto Debian Wiki](https://bitbucket.org/calixtolinuxplatform/calixto-am335x-debian/wiki/calixto-debian-wiki)
+## 1. Host System Requirements
+>
+> **Host machine running a GNU/Linux OS preferably Ubuntu 18.04**
+> 
+> >Ensuring the git installed in your host machine
+>    
+>     sudo apt-get install git
+>       
+> **Create work directory** 
+> >
+> >      
+>     mkdir calixto_workdir 
+> >
+>     cd calixto_workdir
+>
+> >      
+> >      
+> **Clone Linux Sources**
+> >
+>     git clone -b 6.1.1 https://github.com/eaglelinuxplatform/calixto-nxp-linux.git
+> >       
+> **Clone toolchain and compiler**
+> >   
+>     git clone https://github.com/eaglelinuxplatform/calixto-nxp-toolchain.git
+>
+## 2. Toolchain Settings
+>
+> **Setting up toolchain and compiler for the build**
+>    
+>     cd calixto-nxp-toolchain
+> >
+>     source compiler_settings
+>    
+## 3. Build Kernel
+>
+> **Select the Kernel configuration**
+>    
+>     cd ../calixto-nxp-linux
+> >
+>     make imx6ull_calixto_default_defconfig
+>   
+> **Initiate build process**
+>    
+>     make
+> 
+## 4. Build Outputs
+> >
+> >  Kernel Image and DTB files are available on respective locations.
+>  
+>   | File | Location | Description |
+>   | :--- | :--- | :--- |
+>   | zImage| `arch/arm/boot/` | Kernel image |
+>   | imx6ull-calixto-versa256.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-VERSA-SOM, 256MB DDR3 |
+>   | imx6ull-calixto-versa512.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-VERSA-SOM, 512MB DDR3 |
+>   | imx6ull-calixto-versa1024.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-VERSA-SOM, 1024MB DDR3 |
+>   | imx6ull-calixto-tiny256.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-TINY-SOM, 256MB DDR3 |
+>   | imx6ull-calixto-tiny512.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-TINY-SOM, 512MB DDR3 |
+>   | imx6ull-calixto-tiny1024.dtb | `arch/arm/boot/dts/` | dtb file for IMX6ULL-TINY-SOM, 1024MB DDR3 |
+>  
